@@ -25,36 +25,36 @@ sha256 = "543c7da2a7adadf21214938bb79c83ea12b473a4b6ee4ad4bf854e7715e13d1f"
 
 [[packages]]
 name = "packaging"
-version = "26.3"
+version = "26.4"
 
 [[packages.wheels]]
-name = "packaging-26.3-py3-none-any.whl"
-url = "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl"
+name = "packaging-26.4-py3-none-any.whl"
+url = "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl"
 
 [packages.wheels.hashes]
-sha256 = "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+sha256 = "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
 
 [[packages]]
 name = "pillow"
-version = "12.3.0"
+version = "13.0.0"
 
 [[packages.wheels]]
-name = "pillow-12.3.0-cp313-cp313-win_amd64.whl"
-url = "https://files.pythonhosted.org/packages/a6/9b/7a58e61d62be561da3a356fe2384d4059a6345fc130e23ef1c36a5b81d24/pillow-12.3.0-cp313-cp313-win_amd64.whl"
+name = "pillow-13.0.0-cp313-cp313-win_amd64.whl"
+url = "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl"
 
 [packages.wheels.hashes]
-sha256 = "1cca606cd25738df4ed873d5ad46bbdb3d83b5cbca291f6b4ff13a4df6b0bbe8"
+sha256 = "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
 
 [[packages]]
 name = "pillow-heif"
-version = "1.8.0"
+version = "1.9.0"
 
 [[packages.wheels]]
-name = "pillow_heif-1.8.0-cp313-cp313-win_amd64.whl"
-url = "https://files.pythonhosted.org/packages/71/77/fa70118bafb15584e49cba1af544d5be6756b5bfaca76ce25d42481bf4c2/pillow_heif-1.8.0-cp313-cp313-win_amd64.whl"
+name = "pillow_heif-1.9.0-cp313-cp313-win_amd64.whl"
+url = "https://files.pythonhosted.org/packages/ac/3b/617a2479e8d0b834efebefb63f153b144c9d44424c78e99642522f9ef28f/pillow_heif-1.9.0-cp313-cp313-win_amd64.whl"
 
 [packages.wheels.hashes]
-sha256 = "70161d9963702d94bbaa31b2e08e43f6fb3baffccfac8c9ec1d702f6ff620cde"
+sha256 = "82ac7e36788841a933b63ce5621d6cb20631b3e6d82df8a7f934f5271f3a1610"
 
 [[packages]]
 name = "pillow-jxl-plugin"
@@ -91,14 +91,14 @@ sha256 = "299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273"
 
 [[packages]]
 name = "pyyaml"
-version = "6.0.3"
+version = "6.0.4"
 
 [[packages.wheels]]
-name = "pyyaml-6.0.3-cp313-cp313-win_amd64.whl"
-url = "https://files.pythonhosted.org/packages/97/c9/39d5b874e8b28845e4ec2202b5da735d0199dbe5b8fb85f91398814a9a46/pyyaml-6.0.3-cp313-cp313-win_amd64.whl"
+name = "pyyaml-6.0.4-cp313-cp313-win_amd64.whl"
+url = "https://files.pythonhosted.org/packages/bd/09/e785d2a9d64de2449cc3aecaa03f1c34670d7a688dc00da7246a858b7e8f/pyyaml-6.0.4-cp313-cp313-win_amd64.whl"
 
 [packages.wheels.hashes]
-sha256 = "79005a0d97d5ddabfeeea4cf676af11e647e41d81c9a7722a193022accdb6b7c"
+sha256 = "0a3a351f04dc124f9357512bdb80ac37cd1750cf1371da33e7cbb96d80ac865f"
 
 [[packages]]
 name = "rarfile"
@@ -113,11 +113,11 @@ sha256 = "c74341f4b9a3a3ebb35ef396d59daf059eb028f34995a7162950a41d97b84de9"
 
 [[packages]]
 name = "tkinterdnd2"
-version = "0.6.3"
+version = "0.7.0"
 
 [[packages.wheels]]
-name = "tkinterdnd2-0.6.3-py3-none-any.whl"
-url = "https://files.pythonhosted.org/packages/f4/86/fb62a6251863085d9e4ccf80cd0e55a19b91fab752a0b245d59aecade8f8/tkinterdnd2-0.6.3-py3-none-any.whl"
+name = "tkinterdnd2-0.7.0-py3-none-any.whl"
+url = "https://files.pythonhosted.org/packages/eb/13/73054a55222b55604846d78c2e5e0c84bbe9f35bc7d6d9697a289c905b3a/tkinterdnd2-0.7.0-py3-none-any.whl"
 
 [packages.wheels.hashes]
-sha256 = "50c7386302104bfb30d8e15b4cc53c0581bc51a28186ff4d7ad3cb2cc820c936"
+sha256 = "f93d4f5ad439648ba1673f15db3e271cdd08f075c87f43553ffcdde4e634a717"
