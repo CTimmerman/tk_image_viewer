@@ -891,8 +891,7 @@ def im_load(path=None) -> None:
                 if APP.b_animate:
                     APP.im_frame = -1  # Animation increments before displaying.
         im_resize(APP.b_animate)
-    # pylint: disable=W0718
-    except (
+    except (  # pylint: disable=W0718
         tkinter.TclError,
         IOError,
         MemoryError,  # NOSONAR
