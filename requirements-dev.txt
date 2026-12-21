@@ -1,5 +1,5 @@
 black>=26.12.0
-nuitka>=4.4.1
+nuitka>=4.4.4
 # nuitka @ https://github.com/Nuitka/Nuitka/archive/develop.zip
 pre-commit>=4.7.0
 pylint>=4.1.5
